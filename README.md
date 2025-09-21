@@ -1,17 +1,17 @@
 # User Registration
 
-This is a simple user registration application built with React Native and Expo.
+This is a user registration application built with React Native and Expo.
 
 ## Features
 
 - User registration with the following fields:
-    - Code
-    - Name
-    - Email
-    - Password
+  - Code
+  - Name
+  - Email
+  - Password
 - Field validation to ensure that the entered data is valid.
-- Local data persistence on the device using `AsyncStorage`.
-- Buttons to Save, Load, and Clear the form data.
+- Local data persistence on the device using `expo-sqlite`.
+- Buttons to Save, Load, Clear, Remove, and Delete All form data.
 
 ## How to Run the Project
 
@@ -32,7 +32,7 @@ This is a simple user registration application built with React Native and Expo.
 
 4.  **Start the Expo development server:**
     ```bash
-    expo start
+    npx expo start
     ```
 
 5.  **Run on your device or emulator:**
@@ -43,4 +43,4 @@ This is a simple user registration application built with React Native and Expo.
 
 -   [React Native](https://reactnative.dev/)
 -   [Expo](https://expo.dev/)
--   [AsyncStorage](https://react-native-async-storage.github.io/async-storage/)
+-   [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/)
